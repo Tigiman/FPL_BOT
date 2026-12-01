@@ -29,7 +29,8 @@ REMIND_HOURS = [24, 2]
 
 TIMEZONES = [
     ("Минск", "Europe/Minsk"),
-    ("Варшава/Вильнюс", "Europe/Warsaw"),
+    ("Варшава", "Europe/Warsaw"),
+    ("Вильнюс", "Europe/Vilnius"),
     ("Ереван", "Asia/Yerevan"),
     ("Израиль", "Asia/Jerusalem"),
 ]
